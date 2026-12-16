@@ -57,7 +57,7 @@
     "prepare": "vp config --no-agent"
   },
   "dependencies": {
-    "@ox-content/napi": "3.10.2"
+    "@ox-content/napi": "3.15.0"
   },
   "devDependencies": {
     "@kazupon/vp-config": "^1.0.0",
