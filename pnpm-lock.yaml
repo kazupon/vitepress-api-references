@@ -198,8 +198,8 @@ importers:
   .:
     dependencies:
       '@ox-content/napi':
-        specifier: 3.15.0
-        version: 3.15.0
+        specifier: 3.16.4
+        version: 3.16.4
     devDependencies:
       '@kazupon/vp-config':
         specifier: ^1.0.0
@@ -345,47 +345,47 @@ packages:
       '@emnapi/core': ^1.7.1 || ^2.0.0-alpha.3
       '@emnapi/runtime': ^1.7.1 || ^2.0.0-alpha.3
 
-  '@ox-content/binding-darwin-arm64@3.15.0':
-    resolution: {integrity: sha512-bthnx0lUjFdMnkOx42Cv6oKWfifho/1OXliQtqUXYIQExFqYb6JlyfOHekS98KaxfYNllfP57TlfBB65uVYETQ==}
+  '@ox-content/binding-darwin-arm64@3.16.4':
+    resolution: {integrity: sha512-0Yjnkkx/oel7ePGpLwNzw4PN83SJjcDsoQ5pChfkBXhIe0Q8KMa3u6v8CnqRP/JQ+tcPc6Fc5RlssS3VP3/QUQ==}
     cpu: [arm64]
     os: [darwin]
 
-  '@ox-content/binding-darwin-x64@3.15.0':
-    resolution: {integrity: sha512-te4FZADCXNlUTB788EMQ9v9+6z+Pt+AiZ/1IL0/e9xjp35fF4IrmqH9oJY5WKWsaeWbs2izF5JDpE1dmRbFcXA==}
+  '@ox-content/binding-darwin-x64@3.16.4':
+    resolution: {integrity: sha512-vsthCqHAkmELSHHmnwv/X8cDckncR/VlkUsKP8/5oat5zGj4oO0NPphpg4qpwjUvkKpHsgi+JStSYuCO6Cf8PA==}
     cpu: [x64]
     os: [darwin]
 
-  '@ox-content/binding-linux-arm64-gnu@3.15.0':
-    resolution: {integrity: sha512-tfC8WG5Z81MGNtObwoyN+AuEaVrhHIN7rgDzKelQVLkQbhxdjk2C9lRxxVj2+XjoOe0hgs674D6s5piChmSD2g==}
+  '@ox-content/binding-linux-arm64-gnu@3.16.4':
+    resolution: {integrity: sha512-KAUDZCbzydzVjfyYVrs8UkvSXHv6FyteI1t/N+IY/e90CW8FUpez02sKlJV17ITETbwGGKlYh0cDBeVukdY3cw==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@ox-content/binding-linux-arm64-musl@3.15.0':
-    resolution: {integrity: sha512-5MIBcsMKQGtaI7lJykHy9UBNTVjBqjqzg59GkAKbbFT/VLEQLNSkumXqOODHlji5w99dpbpuB2dRWRDiEMDMoA==}
+  '@ox-content/binding-linux-arm64-musl@3.16.4':
+    resolution: {integrity: sha512-4E+Uryq80zgLanrvSii+7+m+BC+M9ktDMxoWkLc4dilX54+9XEkyB+Vsw/Li3rv8MjeKei6CdR7dALpvz5nr7Q==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@ox-content/binding-linux-x64-gnu@3.15.0':
-    resolution: {integrity: sha512-n+Xgj35xlVvPaT25tWnFXDuuXMZ/UVDV4VH48MiIRDG3R+TApTUidtDqFRyERiin/Vb72N03bYxPEZ8+wXh1oA==}
+  '@ox-content/binding-linux-x64-gnu@3.16.4':
+    resolution: {integrity: sha512-37Yz0TXm/y55/Lu8TrIUT5MwWwnkHMp6BqUCR0A50+YeSLG0Lth9ocj5Xs+U+EcoLPlWjIimXAy9wzWoUM4DRg==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@ox-content/binding-linux-x64-musl@3.15.0':
-    resolution: {integrity: sha512-0ZyrJE9BYympLFHMvQjX+bng6W54G7B0+TC5QS6gLgevgf5NUGXrqBkqibOw2ydnIV9ZmsvtlHwTWwUUcqCkAw==}
+  '@ox-content/binding-linux-x64-musl@3.16.4':
+    resolution: {integrity: sha512-6krEkbPItRgHL5/kUkR2P74pWWp599C4rzq1IiTF6KNup3n/Br5KMS/hPKtlHLqMHCRi78veKf36qWb/tVDOKQ==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@ox-content/binding-win32-x64-msvc@3.15.0':
-    resolution: {integrity: sha512-2rJzQwQjoNcr/XJr7KCsFUNsMWhAAwwHSz5YJfjWU9otOGJp/92FFfj1yHTOIKFiQtUb7UVlSUHl7VdrscRIVA==}
+  '@ox-content/binding-win32-x64-msvc@3.16.4':
+    resolution: {integrity: sha512-IIrG3jXNbysKu91WESOY+Upham7Hy/NVr4Pu0KmIXWiZDX7cKR693SktGKtb09IcxTF6TIRujKfrBqXu7aaNAQ==}
     cpu: [x64]
     os: [win32]
 
-  '@ox-content/napi@3.15.0':
-    resolution: {integrity: sha512-gnIs6ZuJX4fo0R80LtAeZTIhKnCXFQGU2+CCTk3RAWz5Gxq9xsGHkjbFCO/0ugGXuq1zyVD1Z7eS/RNa4jYQkQ==}
+  '@ox-content/napi@3.16.4':
+    resolution: {integrity: sha512-8/+himt1Pf36lFvhIZ2GFkN+fKW0mXLAKVApsj64Scwy20cti24B28so32YG8/oVn+njWcXKSrPgJHtMndSJ8Q==}
 
   '@ox-jsdoc/binding-darwin-arm64@0.0.19':
     resolution: {integrity: sha512-D8+rxpv3Gn4/URbcDlmupwbrwIHPPhdpagn6TGF7xYRS5up2F47qRlmuhzUAwXMXQdem+DX3Y/qumvXL2qPknQ==}
@@ -2466,36 +2466,36 @@ snapshots:
       '@tybys/wasm-util': 0.10.3
     optional: true
 
-  '@ox-content/binding-darwin-arm64@3.15.0':
+  '@ox-content/binding-darwin-arm64@3.16.4':
     optional: true
 
-  '@ox-content/binding-darwin-x64@3.15.0':
+  '@ox-content/binding-darwin-x64@3.16.4':
     optional: true
 
-  '@ox-content/binding-linux-arm64-gnu@3.15.0':
+  '@ox-content/binding-linux-arm64-gnu@3.16.4':
     optional: true
 
-  '@ox-content/binding-linux-arm64-musl@3.15.0':
+  '@ox-content/binding-linux-arm64-musl@3.16.4':
     optional: true
 
-  '@ox-content/binding-linux-x64-gnu@3.15.0':
+  '@ox-content/binding-linux-x64-gnu@3.16.4':
     optional: true
 
-  '@ox-content/binding-linux-x64-musl@3.15.0':
+  '@ox-content/binding-linux-x64-musl@3.16.4':
     optional: true
 
-  '@ox-content/binding-win32-x64-msvc@3.15.0':
+  '@ox-content/binding-win32-x64-msvc@3.16.4':
     optional: true
 
-  '@ox-content/napi@3.15.0':
+  '@ox-content/napi@3.16.4':
     optionalDependencies:
-      '@ox-content/binding-darwin-arm64': 3.15.0
-      '@ox-content/binding-darwin-x64': 3.15.0
-      '@ox-content/binding-linux-arm64-gnu': 3.15.0
-      '@ox-content/binding-linux-arm64-musl': 3.15.0
-      '@ox-content/binding-linux-x64-gnu': 3.15.0
-      '@ox-content/binding-linux-x64-musl': 3.15.0
-      '@ox-content/binding-win32-x64-msvc': 3.15.0
+      '@ox-content/binding-darwin-arm64': 3.16.4
+      '@ox-content/binding-darwin-x64': 3.16.4
+      '@ox-content/binding-linux-arm64-gnu': 3.16.4
+      '@ox-content/binding-linux-arm64-musl': 3.16.4
+      '@ox-content/binding-linux-x64-gnu': 3.16.4
+      '@ox-content/binding-linux-x64-musl': 3.16.4
+      '@ox-content/binding-win32-x64-msvc': 3.16.4
 
   '@ox-jsdoc/binding-darwin-arm64@0.0.19':
     optional: true
